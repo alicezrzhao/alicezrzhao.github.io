@@ -216,4 +216,5 @@ I'm Zhuoran Zhao, a third-year Ph.D. candidate in Computational Media and Arts a
   [Paper](https://arxiv.org/abs/2306.10065) / [Code](https://github.com/viiika/Diffusion-Conductor) -->
 
 ## Academic Service
+- Organizer of the [CVEU Workshop](https://cveu.github.io/) at SIGGRAPH Asia 2026
 - Reviewer for ICLR, CVPR, ECCV, AAAI, Siggraph Asia, Pacific Graphics
