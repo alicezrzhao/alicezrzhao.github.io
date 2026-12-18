@@ -10,6 +10,7 @@ redirect_from:
 I'm Zhuoran Zhao, a third-year Ph.D. candidate in Computational Media and Arts at The Hong Kong University of Science and Technology (Guangzhou), supervised by [Prof. Pan Hui](https://panhui.people.ust.hk/) and [Prof. Anyi Rao](https://anyirao.com/). I am currently a visiting student at [MMLab@HKUST](https://mmlab-hkust.github.io/). My research interests are mainly in Interactive Video World Models and 3D Computer Vision. Before that, I received my master's degree in Computer Science (AI Specialization) at National University of Singapore (NUS), supervised by [Prof. Angela Yao](https://www.comp.nus.edu.sg/~ayao/) and [Dr. Linlin Yang](https://mu4yang.com/). I received my B.Eng degree in Software Engineering from South China University of Technology (SCUT).
 
 ## Recent News
+- Dec 2026: <a href="https://alicezrzhao.github.io/mask_forcing/">Mask Forcing</a> is accepted to ICLR 2027!
 - Nov 2026: We release [SolarWM-H3 Memory](https://solarx-team.github.io/SolarWM-H3-Memory), improving long-term scene consistency and preserving visual details across revisits.
 - Oct 2026: We release [SolarWM-H3 Realtime](https://solarx-team.github.io/SolarWM-H3-Realtime/), enabling low-latency interactive video generation from an image and a prompt, with real-time camera control.
 - Sep 2026: Our paper <a href="https://alicezrzhao.github.io/mask_forcing/">Mask Forcing</a> is now available on arXiv!
@@ -33,7 +34,7 @@ I'm Zhuoran Zhao, a third-year Ph.D. candidate in Computational Media and Arts a
     <div style="line-height: 1.5;">
         <p><strong>Mask Forcing: Improving Autoregressive Video Diffusion Distillation via Dual-Noise Masking Rollout</strong></p>
         <p><strong>Zhuoran Zhao</strong>, Shengju Qian, Tongtong Liang, Xianghao Kong, Songchun Zhang, Junchao Huang, Guian Fang, Xin Wang, Pan Hui, Anyi Rao</p>
-        <p>Preprint, 2026.<span class="paper-metrics"><a class="paper-metric paper-metric-github" data-github-repo="delaprada/Mask-Forcing" href="https://github.com/delaprada/Mask-Forcing" target="_blank" rel="noopener noreferrer" aria-label="GitHub stars" hidden><span class="paper-metric-value"></span></a></span></p>
+        <p>ICLR, 2027.<span class="paper-metrics"><a class="paper-metric paper-metric-github" data-github-repo="delaprada/Mask-Forcing" href="https://github.com/delaprada/Mask-Forcing" target="_blank" rel="noopener noreferrer" aria-label="GitHub stars" hidden><span class="paper-metric-value"></span></a></span></p>
         <p>[<a href="https://arxiv.org/pdf/2609.09123">Paper</a>][<a href="https://alicezrzhao.github.io/mask_forcing/">Project Page</a>] [<a href="https://github.com/delaprada/Mask-Forcing">Code</a>]</p>
     </div>
 </div>
